@@ -1,0 +1,10 @@
+{
+  support: 70,
+  agreement: 13,
+  states: 12720,
+  contributions: 174771744,
+  faceVertices: 1421906,
+  containsEnds: true,
+  witnesses: [ [ '56495191513712396624', '1143698070957742782127' ] ],
+  endpointPair: true
+}
